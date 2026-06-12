@@ -1,0 +1,72 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    padding: 30px;
+}
+
+button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0078d7;
+    color: white;
+    font-size: 15px;
+}
+
+
+#divTabela {
+    width: 100%;
+    overflow-x: auto;
+}
+
+#tabela {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#tabela tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+#tabela td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+#cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#cards div {
+    width: 250px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#cards span {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+#cards span:last-child {
+    border-bottom: none;
+}
